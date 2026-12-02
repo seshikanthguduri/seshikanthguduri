@@ -12,7 +12,15 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 
 **Working on:** PostgreSQL HA patterns, Go-based Kubernetes tooling, FinOps for regulated workloads
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-CKA%20%C2%B7%20CKS-326CE5?logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-SA%20Professional-FF9900?logo=amazonwebservices&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-Associate-7B42BC?logo=terraform&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white) ![Go](https://img.shields.io/badge/Go-Tooling-00ADD8?logo=go&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-Platform-FC6D26?logo=gitlab&logoColor=white)
+<p>
+  <a href="https://www.credly.com/badges/a8c6c200-7e83-4da0-9d0e-7799cf86e060/public_url"><img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" alt="Kubestronaut" height="100"></a>
+  <a href="https://www.credly.com/badges/4c29d4e8-031c-4f14-9bf6-2c8d2f9badc5/public_url"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" height="100"></a>
+  <a href="https://www.credly.com/badges/d6438905-e20c-4a4a-86b5-4305c5a5cb2a/public_url"><img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" alt="CKS: Certified Kubernetes Security Specialist" height="100"></a>
+  <a href="https://www.credly.com/badges/a92407bd-382d-4965-9ef5-630315795da4/public_url"><img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" alt="AWS Certified Solutions Architect - Professional" height="100"></a>
+  <a href="https://www.credly.com/badges/99cd5e33-3401-48de-93bd-a40f916bdbfa/public_url"><img src="https://images.credly.com/images/0dc62494-dc94-469a-83af-e35309f27356/blob" alt="HashiCorp Certified: Terraform Associate (003)" height="100"></a>
+  <a href="https://www.credly.com/badges/b3a2166a-6926-45db-9821-3729fd3fce94/public_url"><img src="https://images.credly.com/images/7219d055-4e97-439c-b244-8fbe885fa06b/image.png" alt="CGOA: Certified GitOps Associate" height="100"></a>
+  <a href="https://www.credly.com/badges/12fb6675-9cf5-454b-9979-bfc8bee5fdbf/public_url"><img src="https://images.credly.com/images/bf3fc97e-a12c-4567-86ea-01639b9b15fb/blob" alt="CNPA: Certified Cloud Native Platform Engineering Associate" height="100"></a>
+</p>
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=seshikanthguduri&show_icons=true&theme=tokyonight)
 
