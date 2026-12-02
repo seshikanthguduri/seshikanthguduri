@@ -36,3 +36,11 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 Documentation-first. Metric-honest. Boring, reliable infrastructure. Coaching the next SRE.
 
 I write and build in the open — production Kubernetes, PostgreSQL HA, and platform reliability for teams that take it seriously.
+
+---
+
+#### Recent platform work
+
+- Led an estate-wide secrets-detection rollout that pairs push-time guardrails with full-history scanning across all repositories and languages, wired into incident ticketing and paging so findings are fixed fast instead of sitting in a queue — a defense-in-depth model where the guardrail blocks what it recognizes and the scanner catches what it misses.
+- Set up a self-service internal developer portal with golden-path templates: a team picks its stack and gets a ready repository with structure and access controls in place, plus infrastructure provisioned from code into its cloud account — a working stack the same day, with no prior platform knowledge needed.
+- Root-caused recurring CI job failures (exit 137, OOM-killed containers) on shared container hosts and automated the fix — finished containers are closed out at job end so host memory and CPU stay available for the next jobs — eliminating a large backlog of requeued jobs and saving hundreds of engineer hours across a high-volume CI estate.
