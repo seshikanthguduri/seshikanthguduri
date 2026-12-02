@@ -8,7 +8,13 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 
 **Certifications:** CNCF Kubestronaut (CKA · CKS · CKAD · KCNA · KCSA) · AWS Solutions Architect Professional. 
 
+**Recently earned:** CGOA (Certified GitOps Associate) — passed Nov 2026.
+
 **Working on:** PostgreSQL HA patterns, Go-based Kubernetes tooling, FinOps for regulated workloads
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-CKA%20%C2%B7%20CKS-326CE5?logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-SA%20Professional-FF9900?logo=amazonwebservices&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-Associate-7B42BC?logo=terraform&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white) ![Go](https://img.shields.io/badge/Go-Tooling-00ADD8?logo=go&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-Platform-FC6D26?logo=gitlab&logoColor=white)
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=seshikanthguduri&show_icons=true&theme=tokyonight)
 
 ---
 
@@ -22,12 +28,28 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 
 ---
 
+#### Latest projects
+
+- 🧹 **[ci-container-host-cleanup](https://github.com/seshikanthguduri/ci-container-host-cleanup)** — automated cleanup of finished CI job containers on shared container hosts (Kubernetes CronJob reference implementation); the exit 137 / OOM fix pattern.
+- 🔐 **[secrets-defense-in-depth](https://github.com/seshikanthguduri/secrets-defense-in-depth)** — two-layer secrets defense: push-time guardrail plus full-history scanning with incident payload flow (reference implementation).
+- 🛤️ **[golden-path-scaffolder](https://github.com/seshikanthguduri/golden-path-scaffolder)** — golden-path scaffolder: generate a service repo with permissions, CI, and a Terraform AWS baseline (reference implementation).
+- 🛡️ **[restoreproof](https://github.com/seshikanthguduri/restoreproof)** — restore-test evidence for cloud databases: a coverage ledger and auditor-ready evidence packs for SOC 2, ISO 27001, and HIPAA backup-testing controls. Read-only.
+
+---
+
 #### Find me elsewhere
 
 - **Portfolio:** [seshikanthguduri.github.io](https://seshikanthguduri.github.io/) — full breakdown of certifications, projects, and experience
 - **LinkedIn:** [linkedin.com/in/seshig](https://www.linkedin.com/in/seshig) — where I write about production K8s, Postgres HA, and the Staff engineer transition
 - **Medium:** [Production PostgreSQL](https://towardsaws.com/production-postgresql-17-synchronous-replication-pgbouncer-connection-pooling-and-full-0809c1581016) on Towards AWS
 - **X:** [@seshikanthg](https://x.com/seshikanthg)
+
+---
+
+#### Writing
+
+- 📖 **[How I Cracked Every Major Kubernetes Certification — A Kubestronaut's Battle-Tested Guide](https://medium.com/@seshikanthguduri/how-i-cracked-every-major-kubernetes-certification-a-kubestronauts-battle-tested-guide-aec157134ee9)** — my Kubestronaut journey, on Medium.
+- ✍️ A second Towards AWS deep-dive — on PgBouncer transaction pooling pitfalls — is submitted and in review.
 
 ---
 
