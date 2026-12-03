@@ -22,7 +22,7 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
   <a href="https://www.credly.com/badges/12fb6675-9cf5-454b-9979-bfc8bee5fdbf/public_url"><img src="https://images.credly.com/images/bf3fc97e-a12c-4567-86ea-01639b9b15fb/blob" alt="CNPA: Certified Cloud Native Platform Engineering Associate" height="100"></a>
 </p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=seshikanthguduri&show_icons=true&theme=tokyonight)
+![GitHub stats](./profile-summary-card-output/tokyonight/3-stats.svg)
 
 ---
 
