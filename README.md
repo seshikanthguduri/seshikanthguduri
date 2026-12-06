@@ -69,6 +69,7 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 - ✍️ A second Towards AWS deep-dive — on PgBouncer transaction pooling pitfalls — is submitted and in review.
 - 📖 **[When Spot Nodes Eat Your CI Pipeline](https://medium.com/@seshikanthguduri/when-spot-nodes-eat-your-ci-pipeline-1bfc53a7f79b)** — on Medium.
 - 📖 **[When Enforcing TLS 1.3 Broke Our CI Builds](https://medium.com/@seshikanthguduri/when-enforcing-tls-1-3-broke-our-ci-builds-d0b026e699eb)** — on Medium.
+- 📖 **[The Capacity Contract: Why We Stopped Running Critical CI on Spot](https://medium.com/@seshikanthguduri/the-capacity-contract-why-we-stopped-running-critical-ci-on-spot-9377883d175a)** — on Medium.
 
 ---
 
@@ -87,3 +88,5 @@ I write and build in the open — production Kubernetes, PostgreSQL HA, and plat
 - Root-caused recurring CI job failures (exit 137, OOM-killed containers) on shared container hosts and automated the fix — finished containers are closed out at job end so host memory and CPU stay available for the next jobs — eliminating a large backlog of requeued jobs and saving hundreds of engineer hours across a high-volume CI estate.
 - Root-caused CI pipeline failures on an all-spot Kubernetes node pool: the cloud provider reclaimed spot capacity mid-build and the autoscaler terminated nodes with no guaranteed replacement. Tiered the node capacity in Terraform, critical pipeline stages on on-demand and retry-friendly work on spot, and cleared the failures across the estate. [When Spot Nodes Eat Your CI Pipeline](https://medium.com/@seshikanthguduri/when-spot-nodes-eat-your-ci-pipeline-1bfc53a7f79b)
 - Fixed fleet-wide CI package publishing after the artifact registry enforced TLS 1.3: Java build clients and curl uploads could not negotiate the new protocol and failed at the publish step. Set the TLS protocol configuration once at the shared CI runner layer, with a shared upload script enforcing the latest TLS, so every job inherited the fix. [When Enforcing TLS 1.3 Broke Our CI Builds](https://medium.com/@seshikanthguduri/when-enforcing-tls-1-3-broke-our-ci-builds-d0b026e699eb)
+
+- Tiered the CI capacity contract: classified jobs by failure cost, Spot for retry-safe work and a size-limited on-demand pool for critical jobs, cutting node-loss job failures in a modeled comparison from 62 to 14 failed attempts. Wrote it up here: https://medium.com/@seshikanthguduri/the-capacity-contract-why-we-stopped-running-critical-ci-on-spot-9377883d175a
