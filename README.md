@@ -67,6 +67,8 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 
 - 📖 **[How I Cracked Every Major Kubernetes Certification — A Kubestronaut's Battle-Tested Guide](https://medium.com/@seshikanthguduri/how-i-cracked-every-major-kubernetes-certification-a-kubestronauts-battle-tested-guide-aec157134ee9)** — my Kubestronaut journey, on Medium.
 - ✍️ A second Towards AWS deep-dive — on PgBouncer transaction pooling pitfalls — is submitted and in review.
+- 📖 **[When Spot Nodes Eat Your CI Pipeline](https://medium.com/@seshikanthguduri/when-spot-nodes-eat-your-ci-pipeline-1bfc53a7f79b)** — on Medium.
+- 📖 **[When Enforcing TLS 1.3 Broke Our CI Builds](https://medium.com/@seshikanthguduri/when-enforcing-tls-1-3-broke-our-ci-builds-d0b026e699eb)** — on Medium.
 
 ---
 
