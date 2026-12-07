@@ -35,6 +35,7 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 
 #### Recent publications
 
+- 📖 [Turning On mTLS Without Taking the Mesh Down: A Namespace at a Time](https://medium.com/@seshikanthguduri/turning-on-mtls-without-taking-the-mesh-down-a-namespace-at-a-time-61f2d0221e6b) — turning on Istio mTLS a namespace at a time, on Medium. · also on [dev.to](https://dev.to/seshikanthguduri/turning-on-mtls-without-taking-the-mesh-down-a-namespace-at-a-time-3lgl)
 - 📖 [The NSA Said Hurry. So I Built the Inventory First.](https://medium.com/@seshikanthguduri/the-nsa-said-hurry-so-i-built-the-inventory-first-f3a0f771edaf) — post-quantum readiness starts with a crypto inventory, on Medium. · also on [dev.to](https://dev.to/seshikanthguduri/the-nsa-said-hurry-so-i-built-the-inventory-first-5feg)
 - 📖 [Transaction Pooling Will Break Your Session State: PgBouncer Pitfalls After the Easy Setup](https://medium.com/@seshikanthguduri/55ab7240f58d) — published in Towards AWS on Medium. · also on [dev.to](https://dev.to/seshikanthguduri/transaction-pooling-will-break-your-session-state-pgbouncer-pitfalls-after-the-easy-setup-3kim)
 - 📖 [The Model Did Not Make It Safe. The Harness Did.](https://medium.com/@seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-418c6e3edba3) — guardrails for agent-run infrastructure changes, on Medium. · also on [dev.to](https://dev.to/seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-3104)
