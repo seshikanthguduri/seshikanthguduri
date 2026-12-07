@@ -72,6 +72,7 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 - 📖 **[The Capacity Contract: Why We Stopped Running Critical CI on Spot](https://medium.com/@seshikanthguduri/the-capacity-contract-why-we-stopped-running-critical-ci-on-spot-9377883d175a)** — on Medium.
 - 📖 **[When a Secret Leaks, Disable the Identity Behind It](https://medium.com/@seshikanthguduri/when-a-secret-leaks-disable-the-identity-behind-it-29108bd05ac4)** — on Medium.
 - 📖 [The Model Did Not Make It Safe. The Harness Did.](https://medium.com/@seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-418c6e3edba3) on Medium.
+- 📖[The NSA Said Hurry. So I Built the Inventory First.](https://medium.com/@seshikanthguduri/the-nsa-said-hurry-so-i-built-the-inventory-first-f3a0f771edaf) on Medium.
 
 ---
 
@@ -94,4 +95,5 @@ I write and build in the open — production Kubernetes, PostgreSQL HA, and plat
 
 - Added a third line to secrets defense in depth: when a leaked secret resolves to a person, the response disables the account in Active Directory and Entra ID and restores access only after the user completes security training in Workday; machine credentials are revoked at the issuer and the workload is quarantined. Wrote it up here: https://medium.com/@seshikanthguduri/when-a-secret-leaks-disable-the-identity-behind-it-29108bd05ac4
 - Tiered the CI capacity contract: classified jobs by failure cost, Spot for retry-safe work and a size-limited on-demand pool for critical jobs, cutting node-loss job failures in a modeled comparison from 62 to 14 failed attempts. Wrote it up here: https://medium.com/@seshikanthguduri/the-capacity-contract-why-we-stopped-running-critical-ci-on-spot-9377883d175a
-- Built a reference agent harness: guards for Kubernetes manifests and Terraform plans, a plan template, and a verifier that reports pass, fail, and unchecked separately. Wrote it up here: https://medium.com/@seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-418c6e3edba3 and the implementation is here: https://github.com/seshikanthguduri/agent-harness
+- Built a reference agent harness: guards for Kubernetes manifests and Terraform plans, a plan template, and a verifier that reports pass, fail, and unchecked separately. Wrote it up here: https://medium.com/@seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-418c6e3edba3 and the implementation is here: https://https://github.com/seshikanthguduri/agent-harness
+- Built a post-quantum readiness toolkit: a scanner that inventories certificates and Kubernetes manifests, scores assets by harvest risk, and generates an ordered migration plan, plus a working hybrid X25519 and ML-KEM-768 key exchange demo. Wrote it up here: https://medium.com/@seshikanthguduri/the-nsa-said-hurry-so-i-built-the-inventory-first-f3a0f771edaf and the implementation is here: https://github.com/seshikanthguduri/pqc-readiness
