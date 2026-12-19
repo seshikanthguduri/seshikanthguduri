@@ -29,6 +29,7 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
   <a href="https://www.credly.com/badges/50b85e27-2004-4f6e-bebb-8bd0d9a7f8c6/public_url"><img src="https://images.credly.com/images/6ce2cd9e-113e-4fb6-b6de-454b776ae7ed/image.png" alt="Harness Certified Continuous Integration Architect" height="100"></a>
   <a href="https://www.credly.com/badges/d44266f8-4305-46b5-9ea2-f25cb5f7cb31/public_url"><img src="https://images.credly.com/images/74906bef-749e-4e7e-b0a5-ae2f6eff5a06/image.png" alt="Harness Certified Continuous Delivery & GitOps Developer" height="100"></a>
   <a href="https://www.credly.com/badges/a905bdbe-7a98-4dd1-abb1-d4e3717acfd4/public_url"><img src="https://images.credly.com/images/0ba869ae-4148-4f37-b69b-eed890a19ae8/image.png" alt="Harness Certified Internal Developer Portal Developer" height="100"></a>
+  <a href="https://www.credly.com/badges/3e10094b-d7a2-4530-9e67-0ff129e43653/public_url"><img src="https://images.credly.com/images/d7d4ddc8-7df8-4c03-9343-507b51e0ef99/image.png" alt="ICA: Istio Certified Associate" height="100"></a>
 </p>
 
 ![GitHub stats](./profile-summary-card-output/tokyonight/3-stats.svg)
