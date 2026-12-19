@@ -8,7 +8,7 @@ I build the resilient, secure Kubernetes and PostgreSQL platforms that regulated
 
 **Certifications:** CNCF Kubestronaut (CKA · CKS · CKAD · KCNA · KCSA) · AWS Solutions Architect Professional. 
 
-**Recently earned:** CGOA (Certified GitOps Associate) — passed Nov 2026.
+**Recently earned:** ICA (Istio Certified Associate) — passed Dec 2026.
 
 **Working on:** PostgreSQL HA patterns, Go-based Kubernetes tooling, FinOps for regulated workloads
 
